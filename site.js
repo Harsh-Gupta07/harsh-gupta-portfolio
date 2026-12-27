@@ -19,14 +19,6 @@ themeButton.addEventListener('click', () => {
   try { localStorage.setItem('portfolioTheme', t); } catch (e) {}
 });
 
-// Projects without a saved screenshot show their name; a fresh one replaces it if the service answers
-document.querySelectorAll('[data-shot]').forEach((box) => {
-  const img = new Image();
-  img.alt = '';
-  img.onload = () => img.naturalWidth >= 1000 && box.append(img);
-  img.src = `https://s.wordpress.com/mshots/v1/${encodeURIComponent(box.dataset.shot)}?w=1400`;
-});
-
 if (window.gsap && window.ScrollTrigger) {
   gsap.registerPlugin(ScrollTrigger);
   // Wrap words so they can move one at a time, leaving highlighted ones whole
