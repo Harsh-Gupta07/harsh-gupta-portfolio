@@ -32,7 +32,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .btn:active { transform: translate(4px, 4px); box-shadow: 0 0 0 var(--line); }
 .btn.hot { background: var(--orange); color: var(--ink); }
 .chip { display: inline-flex; align-items: center; gap: .5rem; padding: .38rem .85rem; border: 2px solid var(--ink); border-radius: 99px; background: #fff; color: var(--ink); font-size: .88rem; font-weight: 700; }
-.chip img { width: 18px; height: 18px; }
+.chip img { width: 18px; height: 18px; object-fit: contain; }
 .chips { display: flex; flex-wrap: wrap; gap: .55rem; }
 
 .top { position: fixed; z-index: 50; inset: 0 0 auto; height: var(--head); background: var(--paper); border-bottom: 2px solid var(--line); }
