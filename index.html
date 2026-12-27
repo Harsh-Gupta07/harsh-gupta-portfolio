@@ -3,11 +3,16 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Harsh Gupta is a third-year Computer Science student, Lead AI Researcher, frontend developer, EPAM CoE participant and founder of TechArena LNCT." />
+  <meta name="description" content="Harsh Gupta is a frontend developer and third-year Computer Science student in Bhopal. Six live websites, AI tool research at A2 Infotech, and founder of TechArena LNCT." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://harsh-gupta07.github.io/harsh-gupta-portfolio/" />
+  <meta property="og:image" content="https://harsh-gupta07.github.io/harsh-gupta-portfolio/assets/og.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23ff6b21'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Arial' font-weight='700' font-size='28'%3EHG%3C/text%3E%3C/svg%3E" />
   <meta name="theme-color" content="#0b0b0b" />
-  <meta property="og:title" content="Harsh Gupta — Developer, AI Researcher & Community Builder" />
-  <meta property="og:description" content="Development, practical AI research, industry learning and technical-community leadership." />
-  <title>Harsh Gupta — Developer, AI Researcher & Community Builder</title>
+  <meta property="og:title" content="Harsh Gupta | Frontend Developer, Bhopal" />
+  <meta property="og:description" content="Six live websites, AI tool research at A2 Infotech, and a 250-team national coding event." />
+  <title>Harsh Gupta | Frontend Developer, Bhopal</title>
 
   <script>
     (function () {
@@ -21,20 +26,13 @@
       var themeMeta = document.querySelector('meta[name="theme-color"]');
       if (themeMeta) themeMeta.setAttribute('content', savedTheme === 'dark' ? '#0b0b0b' : '#fbfaf7');
 
-      var loaderSeen = false;
-      try { loaderSeen = sessionStorage.getItem('portfolioLoaderSeen') === 'true'; } catch (error) {}
-      document.documentElement.classList.add('js', loaderSeen ? 'preloader-revealed' : 'preloader-active');
-      if (!loaderSeen) {
-        window.__portfolioSafetyTimer = window.setTimeout(function () {
-          document.documentElement.classList.remove('js', 'preloader-active');
-        }, 9000);
-      }
+      document.documentElement.classList.add('js');
     }());
   </script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600&family=Sora:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600&family=Sora:wght@500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="tokens.css" />
 
   <style>
@@ -74,25 +72,7 @@
       line-height: 1.65;
       overflow-x: clip;
     }
-    html.preloader-active, html.preloader-active body { overflow: hidden; overscroll-behavior: none; }
     body.menu-open { overflow: hidden; }
-    .portfolio-preloader { display: none; position: fixed; inset: 0; z-index: 2147483647; align-items: center; justify-content: center; overflow: hidden; background: #000; opacity: 1; transition: opacity .72s var(--ease); isolation: isolate; }
-    .js.preloader-active .portfolio-preloader { display: flex; }
-    .portfolio-preloader.is-closing { opacity: 0; pointer-events: none; }
-    .preloader-video-frame { position: relative; width: min(100vw, 177.778vh); height: min(56.25vw, 100vh); overflow: hidden; background: #000; }
-    .portfolio-loader-video { width: 100%; height: 100%; display: block; object-fit: cover; object-position: center; background: #000; pointer-events: none; user-select: none; -webkit-user-select: none; }
-    .loader-progress { position: absolute; left: 50%; bottom: max(12px, 2.2%); width: min(112px, 22%); height: 2px; overflow: hidden; border-radius: 999px; background: rgba(255,107,33,.2); opacity: 1; transform: translateX(-50%); transition: opacity .25s ease; }
-    .loader-progress::after { content: ""; position: absolute; inset: 0; background: var(--orange); transform: translateX(-100%); animation: loader-buffer 1.15s ease-in-out infinite; }
-    .loader-progress.is-hidden { opacity: 0; }
-    @keyframes loader-buffer { 50% { transform: translateX(35%); } 100% { transform: translateX(100%); } }
-    .js.preloader-active body > :not(.portfolio-preloader) { opacity: 0; transform: scale(.992); }
-    .js body > header, .js body > main, .js body > footer { transition: opacity .8s var(--ease), transform .8s var(--ease); transform-origin: 50% 20%; }
-    .js.preloader-revealed body > header, .js.preloader-revealed body > main, .js.preloader-revealed body > footer { opacity: 1; transform: scale(1); }
-    @media (prefers-reduced-motion: reduce) {
-      .portfolio-preloader { transition-duration: .18s; }
-      .js body > header, .js body > main, .js body > footer { transition-duration: .18s; }
-      .loader-progress::after { animation-duration: .7s; }
-    }
     a { color: inherit; text-decoration: none; }
     a:focus-visible, button:focus-visible { outline: 2px solid var(--orange); outline-offset: 4px; }
     img { display: block; max-width: 100%; }
@@ -109,13 +89,15 @@
       font-family: "Sora", "Inter", sans-serif;
     }
     h1, h2, h3, p { margin-top: 0; }
-    h1, h2, h3 { min-width: 0; overflow-wrap: anywhere; }
+    h1, h2, h3 { min-width: 0; overflow-wrap: break-word; }
+    section[id] { scroll-margin-top: 40px; }
     p { font-family: "Manrope", "Inter", sans-serif; }
     h2 {
       margin-bottom: 24px;
-      font-size: clamp(2.5rem, 6vw, 5.3rem);
-      line-height: .98;
-      letter-spacing: -.055em;
+      font-size: clamp(2.3rem, 5vw, 4.2rem);
+      line-height: 1.02;
+      letter-spacing: -.045em;
+      text-wrap: balance;
     }
     .section-copy { max-width: 700px; margin-bottom: 0; color: var(--muted-dark); font-size: 1.05rem; }
     .section-dark .section-copy { color: var(--muted); }
@@ -226,28 +208,23 @@
     html[data-theme="light"] .section-dark .section-copy,
     html[data-theme="light"] .work-heading p { color: var(--muted-dark); }
     html[data-theme="light"] .project-card,
-    html[data-theme="light"] .timeline-item,
-    html[data-theme="light"] .proof-card { color: var(--white); }
+    html[data-theme="light"] .timeline-item { color: var(--white); }
     html[data-theme="light"] .experience-timeline::before { background: rgba(11,11,11,.16); }
     html[data-theme="dark"] body { color: #f4f2ed; background: var(--ink); }
     html[data-theme="dark"] .section-cream { color: #f4f2ed; background: var(--ink-2); }
     html[data-theme="dark"] .section-copy,
-    html[data-theme="dark"] .detail-row p,
-    html[data-theme="dark"] .tool-copy small { color: var(--muted); }
+    html[data-theme="dark"] .detail-row p { color: var(--muted); }
     html[data-theme="dark"] .detail-row { border-color: var(--line-dark); }
-    html[data-theme="dark"] .skill-group-head::after { background: var(--line-dark); }
-    html[data-theme="dark"] .stack-code,
-    html[data-theme="dark"] .tool-card { color: #f4f2ed; border-color: var(--line-dark); background: var(--ink-3); box-shadow: 0 8px 22px rgba(0,0,0,.16); }
-    html[data-theme="dark"] .tool-icon { border-color: var(--line-dark); background: var(--ink-2); }
-    html[data-theme="dark"] .tool-card img[src*="github"],
-    html[data-theme="dark"] .tool-card img[src*="vercel"] { filter: invert(1); }
-    html[data-theme="dark"] .tool-card.is-concept .tool-icon img { filter: invert(49%) sepia(96%) saturate(2301%) hue-rotate(346deg) brightness(101%) contrast(102%); }
+    html[data-theme="dark"] .skill-groups, html[data-theme="dark"] .skill-group { border-color: var(--line-dark); }
+    html[data-theme="dark"] .skill-group p { color: var(--muted); }
+    html[data-theme="dark"] .skill-group img[src*="github"], html[data-theme="dark"] .skill-group img[src*="vercel"] { filter: invert(1); }
     html[data-theme="dark"] #contact { background: var(--ink-2); }
     html.theme-ready body,
     html.theme-ready .hero,
     html.theme-ready .section,
-    html.theme-ready .tool-card,
     html.theme-ready .contact-shell { transition: color .35s var(--ease), background-color .35s var(--ease), border-color .35s var(--ease); }
+
+    html[data-theme="dark"] .section-orange, html[data-theme="dark"] .section-orange h3, html[data-theme="dark"] .section-orange p { color: var(--ink); }
 
     /* Hero */
     .hero {
@@ -306,8 +283,9 @@
       max-width: 760px;
       margin: 28px 0 26px;
       font-size: clamp(3.25rem, 6.6vw, 6.25rem);
-      line-height: .92;
-      letter-spacing: -.065em;
+      line-height: .98;
+      letter-spacing: -.055em;
+      text-wrap: balance;
     }
     .orange { color: var(--orange); }
     .hero-copy { max-width: 720px; margin-bottom: 0; color: #b7b7b7; font-size: clamp(1rem, 1.8vw, 1.2rem); }
@@ -434,18 +412,8 @@
     .project-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; }
     .project-tags span { padding: 7px 10px; color: #c7c7c7; border: 1px solid var(--line-dark); border-radius: 999px; font-size: .74rem; font-weight: 600; }
 
-    /* Stack marquee */
-    .marquee { overflow: hidden; color: var(--ink); background: var(--orange); border-top: 1px solid rgba(0,0,0,.18); border-bottom: 1px solid rgba(0,0,0,.18); }
-    .marquee-track { width: max-content; display: flex; gap: 24px; padding: 18px 0; animation: marquee 24s linear infinite; }
-    .marquee-item { display: inline-flex; align-items: center; gap: 24px; font-family: "Sora", sans-serif; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; }
-    .marquee-item::after { content: "✦"; }
-    @keyframes marquee { to { transform: translateX(-50%); } }
-
     /* Experience timeline */
     .experience-intro { max-width: 760px; margin-bottom: 64px; }
-    .experience-intro h2,
-    .leadership-main h3 { font-family: "Caveat", "Sora", cursive; font-weight: 700; }
-    .experience-intro h2 { font-size: clamp(3.25rem, 7vw, 6rem); letter-spacing: -.025em; }
     .experience-timeline { --timeline-progress: 0; position: relative; display: grid; gap: 38px; padding: 10px 0; }
     .experience-timeline::before,
     .timeline-progress { content: ""; position: absolute; top: 0; bottom: 0; left: 50%; width: 2px; border-radius: 999px; transform: translateX(-50%); }
@@ -489,24 +457,13 @@
     .timeline-milestone::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--gold); }
 
     /* Skills */
-    .skills-grid { display: grid; grid-template-columns: minmax(250px,.68fr) minmax(0,1.32fr); gap: clamp(44px,6vw,76px); align-items: start; }
-    .skills-intro { position: sticky; top: 112px; min-width: 0; }
-    .stack-code { display: inline-block; margin-top: 24px; padding: 7px 10px; color: var(--orange); border: 1px solid var(--line-light); border-radius: 7px; background: var(--paper); font-family: Consolas, "Courier New", monospace; font-size: .75rem; font-weight: 700; letter-spacing: .02em; }
-    .skill-groups { display: grid; gap: 30px; min-width: 0; }
-    .skill-group { min-width: 0; }
-    .skill-group-head { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
-    .skill-group-head h3 { margin: 0; font-size: clamp(1rem,1.6vw,1.2rem); letter-spacing: -.025em; }
-    .skill-group-head::after { content: ""; height: 1px; flex: 1; background: var(--line-light); }
-    .tool-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 10px; }
-    .tool-card { min-width: 0; min-height: 82px; display: flex; align-items: center; gap: 14px; padding: 14px 15px; border: 1px solid var(--line-light); border-radius: 12px; background: var(--white); box-shadow: 0 8px 22px rgba(11,11,11,.035); transition: transform .28s var(--ease), border-color .28s var(--ease), box-shadow .28s var(--ease); }
-    .tool-card:hover { transform: translateY(-4px); border-color: rgba(255,107,33,.72); box-shadow: 0 14px 30px rgba(11,11,11,.08); }
-    .tool-icon { width: 42px; height: 42px; flex: 0 0 42px; display: grid; place-items: center; padding: 7px; border: 1px solid rgba(11,11,11,.08); border-radius: 9px; background: var(--paper); }
-    .tool-icon img { width: 100%; height: 100%; object-fit: contain; }
-    .tool-card.is-concept .tool-icon { background: rgba(255,107,33,.07); border-color: rgba(255,107,33,.18); }
-    .tool-card.is-concept .tool-icon img { filter: invert(49%) sepia(96%) saturate(2301%) hue-rotate(346deg) brightness(101%) contrast(102%); }
-    .tool-copy { min-width: 0; line-height: 1.25; }
-    .tool-copy strong { display: block; overflow-wrap: anywhere; font-family: "Sora", "Inter", sans-serif; font-size: .86rem; letter-spacing: -.018em; }
-    .tool-copy small { display: block; margin-top: 4px; color: var(--muted-dark); font-size: .69rem; line-height: 1.3; }
+    .skill-groups { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 0; border-top: 1px solid var(--line-light); }
+    .skill-group { padding: 32px 32px 8px 0; }
+    .skill-group + .skill-group { padding-left: 32px; border-left: 1px solid var(--line-light); }
+    .skill-group h3 { margin-bottom: 20px; font-size: 1.35rem; letter-spacing: -.03em; }
+    .skill-group ul { display: grid; gap: 14px; margin: 0 0 22px; padding: 0; list-style: none; }
+    .skill-group li { display: flex; align-items: center; gap: 12px; font-weight: 600; }
+    .skill-group p { margin: 0; color: var(--muted-dark); }
 
     /* Leadership */
     .leadership-grid { display: grid; grid-template-columns: 1.18fr .82fr; gap: 24px; }
@@ -520,15 +477,9 @@
     .leadership-stat b { max-width: 210px; line-height: 1.3; }
 
     /* Proof */
-    .proof-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
-    .proof-card { min-height: 280px; display: flex; flex-direction: column; padding: 30px; border: 1px solid var(--line-dark); border-radius: var(--radius-lg); background: var(--ink-2); }
-    .proof-card .label { color: var(--orange); font-size: .76rem; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; }
-    .proof-card h3 { margin: auto 0 16px; font-size: clamp(1.4rem, 2.6vw, 2.3rem); line-height: 1.08; letter-spacing: -.035em; }
-    .proof-card p { margin-bottom: 0; color: var(--muted); }
 
     /* Contact */
     .contact-shell { position: relative; overflow: hidden; padding: clamp(38px, 7vw, 82px); color: var(--white); background: var(--ink); border-radius: var(--radius-xl); }
-    .contact-shell::after { content: ""; position: absolute; width: 420px; height: 420px; right: -150px; bottom: -210px; background: var(--orange); border-radius: 50%; }
     .contact-inner { position: relative; z-index: 1; display: grid; grid-template-columns: 1.2fr .8fr; gap: 38px; align-items: end; }
     .contact-shell h2 { max-width: 880px; margin-bottom: 22px; }
     .contact-shell p { max-width: 700px; margin-bottom: 0; color: #b4b4b4; }
@@ -558,7 +509,6 @@
     [data-delay="1"] { --reveal-delay: 100ms; }
     [data-delay="2"] { --reveal-delay: 200ms; }
     [data-delay="3"] { --reveal-delay: 300ms; }
-    .counter { display: inline-block; font-variant-numeric: tabular-nums; }
 
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
@@ -572,11 +522,9 @@
       .hero-grid, .about-grid, .skills-grid, .contact-inner { grid-template-columns: 1fr; }
       .portrait-shell { width: min(76vw, 430px); justify-self: start; margin: -16px 0 0 28px; }
       .about-sticky { position: static; }
-      .skills-intro { position: static; }
       .project-card.featured { grid-column: auto; display: flex; }
       .featured .project-visual { min-height: 380px; }
       .leadership-grid { grid-template-columns: 1fr; }
-      .proof-grid { grid-template-columns: 1fr 1fr; }
       .contact-actions { grid-template-columns: repeat(2, 1fr); }
       .numbers-grid { grid-template-columns: repeat(2, 1fr); }
       .number-item:nth-child(2) { border-right: 0; }
@@ -610,13 +558,15 @@
     @media (max-width: 760px) {
       .container { width: min(calc(100% - 24px), var(--max)); }
       .hero { padding-top: 112px; }
-      h1 { font-size: clamp(3.5rem, 17vw, 6rem); }
+      h1 { font-size: clamp(2.9rem, 13.5vw, 5rem); }
+      .number-item { min-height: 0; }
       .portrait-shell { width: min(86vw, 390px); margin: -10px 0 0 15px; }
       .portrait-note { left: -8px; bottom: 35px; }
       .work-heading { align-items: start; flex-direction: column; }
       .project-grid { grid-template-columns: 1fr; }
-      .project-visual, .featured .project-visual { min-height: 280px; }
-      .skill-groups, .proof-grid, .contact-actions { grid-template-columns: 1fr; }
+      .project-visual, .featured .project-visual { min-height: 0; aspect-ratio: 1.4; }
+      .skill-groups, .contact-actions { grid-template-columns: 1fr; }
+      .skill-group, .skill-group + .skill-group { padding: 26px 0; border-left: 0; border-bottom: 1px solid var(--line-light); }
       .detail-row { grid-template-columns: 1fr; gap: 8px; }
       .experience-timeline { gap: 26px; padding-left: 31px; }
       .experience-timeline::before, .timeline-progress { left: 8px; }
@@ -629,31 +579,18 @@
 
     @media (max-width: 520px) {
       .section { padding: 72px 0; }
-      .numbers-grid { grid-template-columns: 1fr; }
-      .number-item { min-height: 118px; border-right: 0; border-bottom: 1px solid var(--line-dark); }
-      .number-item:last-child { border-bottom: 0; }
+      .number-item { padding: 20px 16px; }
       .project-content, .featured .project-content { padding: 22px; }
       .project-top { margin-bottom: 30px; }
-      .leadership-main, .leadership-stat, .proof-card { border-radius: 22px; }
+      .leadership-main, .leadership-stat { border-radius: 22px; }
       .contact-shell { padding: 30px 20px; border-radius: 24px; }
       .contact-link { padding-inline: 14px; font-size: .88rem; }
-      .tool-grid { grid-template-columns: 1fr; }
-      .tool-card { min-height: 76px; }
       .portfolio-footer { padding-inline: 14px; }
       .portfolio-footer p { font-size: .8rem; }
     }
   </style>
 </head>
 <body>
-  <div id="portfolio-preloader" class="portfolio-preloader" role="status" aria-label="Opening Harsh Gupta's portfolio">
-    <div class="preloader-video-frame">
-      <video id="portfolio-loader-video" class="portfolio-loader-video" autoplay muted playsinline preload="auto" disablepictureinpicture controlslist="nodownload noplaybackrate nofullscreen" aria-label="Harsh Gupta portfolio introduction animation">
-        <source src="assets/videos/portfolio-loader.mp4" type="video/mp4" />
-      </video>
-      <div class="loader-progress" aria-hidden="true"></div>
-    </div>
-  </div>
-
   <header class="nav-shell">
     <nav class="nav container" aria-label="Primary navigation">
       <a class="brand" href="#top" aria-label="Harsh Gupta home"><span class="brand-mark">HG</span><span>Harsh Gupta</span></a>
@@ -682,28 +619,28 @@
       <div class="container hero-grid">
         <div data-reveal>
           <div class="availability"><i></i> Third-year CS student · Bhopal</div>
-          <h1>Developer. <span class="orange">AI researcher.</span> Community builder.</h1>
-          <p class="hero-copy">I’m Harsh Gupta. I build responsive web products, research practical AI tools at A2 Infotech, develop through the EPAM CoE program, and lead TechArena LNCT.</p>
+          <h1>I build websites that <span class="orange">go live.</span></h1>
+          <p class="hero-copy">I’m Harsh Gupta, a frontend developer in Bhopal. I have shipped six sites, for a company, an academy, courses and an event. I also research AI tools at A2 Infotech and founded TechArena LNCT, a 30-member developer community.</p>
           <div class="hero-actions">
-            <a class="button button-primary" href="#experience">View experience <span>↓</span></a>
+            <a class="button button-primary" href="#projects">See my work <span>↓</span></a>
             <a class="button button-ghost" href="Harsh_Gupta_Resume.pdf" target="_blank" rel="noopener">Open résumé</a>
           </div>
-          <div class="hero-meta"><span>EPAM CoE participant</span><span>Lead AI Researcher at A2 Infotech</span><span>Founder, TechArena LNCT</span></div>
+          <div class="hero-meta"><span>Developer &amp; AI Researcher, A2 Infotech</span><span>EPAM CoE participant</span><span>Open to internships</span></div>
         </div>
 
         <div class="portrait-shell" data-reveal data-delay="1">
-          <div class="portrait-card"><img src="assets/harsh-gupta.webp" alt="Harsh Gupta, developer, AI researcher and TechArena founder" /></div>
-          <div class="portrait-note">Building across disciplines<small>Products · AI · Communities</small></div>
+          <div class="portrait-card"><img src="assets/harsh-gupta.webp" alt="Harsh Gupta, frontend developer" width="800" height="1000" fetchpriority="high" /></div>
+          <div class="portrait-note">Founder, TechArena LNCT<small>250+ teams at our coding league</small></div>
         </div>
       </div>
     </section>
 
     <section class="numbers-strip" aria-label="Portfolio highlights">
       <div class="container numbers-grid">
-        <div class="number-item"><span class="metric counter" data-target="5" data-final="5">5</span><span>Live deployed projects</span></div>
-        <div class="number-item"><span class="metric counter" data-target="8.34" data-decimals="2" data-final="8.34">8.34</span><span>Current B.Tech CGPA</span></div>
-        <div class="number-item"><span class="metric counter" data-target="250" data-suffix="+" data-final="250+">250+</span><span>Teams in Coding Premier League</span></div>
-        <div class="number-item"><span class="metric counter" data-target="1" data-prefix="₹" data-suffix="L" data-final="₹1L">₹1L</span><span>National-level quiz prize</span></div>
+        <div class="number-item"><span class="metric">6</span><span>Live websites</span></div>
+        <div class="number-item"><span class="metric">8.34</span><span>Current B.Tech CGPA</span></div>
+        <div class="number-item"><span class="metric">250+</span><span>Teams at Coding Premier League</span></div>
+        <div class="number-item"><span class="metric">₹1L</span><span>National-level quiz prize</span></div>
       </div>
     </section>
 
@@ -711,28 +648,24 @@
       <div class="container about-grid">
         <div class="about-sticky" data-reveal="left">
           <div class="eyebrow">Professional profile</div>
-          <h2>Code, AI &<br />community.</h2>
-          <p class="section-copy">My work connects product delivery, practical research and technical leadership.</p>
+          <h2>About me</h2>
+          
         </div>
 
         <div data-reveal="right" data-delay="1">
-          <p class="about-copy">I’m a third-year B.Tech Computer Science student building an early career across three connected areas: <strong>developing responsive products, evaluating AI tools for real workflows, and leading technical communities.</strong> I learn by taking responsibility for work that reaches users, teams and students.</p>
+          <p class="about-copy">I’m a third-year B.Tech Computer Science student. I learn fastest when <strong>someone is waiting to use what I’m making,</strong> so I take on real sites, real events and real teams alongside my degree.</p>
           <div class="detail-list">
             <article class="detail-row">
-              <div class="detail-label">Current work</div>
-              <div><h3>Lead Artificial Intelligence Researcher · A2 Infotech</h3><p>Evaluating practical AI tools across development and content workflows after contributing as a Frontend Developer.</p></div>
-            </article>
-            <article class="detail-row">
-              <div class="detail-label">Industry program</div>
-              <div><h3>EPAM CoE Project Development Program</h3><p>Developing industry-oriented project, Agile collaboration and engineering practices through EPAM’s Centre of Excellence journey.</p></div>
-            </article>
-            <article class="detail-row">
               <div class="detail-label">Education</div>
-              <div><h3>Lakshmi Narain College of Technology Excellence, Bhopal</h3><p>B.Tech in Computer Science · 2024–2028 · CGPA <span class="counter" data-target="8.34" data-decimals="2" data-suffix="/10" data-final="8.34/10">8.34/10</span></p></div>
+              <div><h3>Lakshmi Narain College of Technology Excellence, Bhopal</h3><p>B.Tech in Computer Science · 2024–2028 · CGPA 8.34/10</p></div>
             </article>
             <article class="detail-row">
-              <div class="detail-label">Leadership</div>
-              <div><h3>Founder · TechArena LNCT</h3><p>Building a 30-member developer community and leading the national-level Coding Premier League.</p></div>
+              <div class="detail-label">Hackathon</div>
+              <div><h3>Winner, Version Beta at MANIT Bhopal</h3><p>National-level 36-hour hackathon, with a ₹15,000 cash prize.</p></div>
+            </article>
+            <article class="detail-row">
+              <div class="detail-label">Award</div>
+              <div><h3>₹1,00,000 quiz prize</h3><p>Won at PSY (Pratibha Samman Yojna 2025), a national-level quiz, and honoured by the Collector of Bhopal.</p></div>
             </article>
             <article class="detail-row">
               <div class="detail-label">School</div>
@@ -740,11 +673,11 @@
             </article>
             <article class="detail-row">
               <div class="detail-label">Certification</div>
-              <div><h3>Microsoft 365 Certified: Fundamentals</h3><p>Microsoft certification in productivity, collaboration and foundational cloud concepts.</p></div>
+              <div><h3>Microsoft 365 Certified: Fundamentals</h3><p>Issued by Microsoft.</p></div>
             </article>
             <article class="detail-row">
               <div class="detail-label">Languages</div>
-              <div><h3>Hindi & English</h3><p>Comfortable presenting ideas, collaborating with teams and communicating with stakeholders.</p></div>
+              <div><h3>Hindi & English</h3></div>
             </article>
           </div>
         </div>
@@ -754,11 +687,16 @@
     <section class="section section-dark" id="projects">
       <div class="container">
         <div class="work-heading" data-reveal>
-          <div><div class="eyebrow">Selected work</div><h2>Products built<br />for real use.</h2></div>
-          <p>Deployed websites for companies, courses, events and institutions—showing how I translate requirements into structured digital products.</p>
+          <div><div class="eyebrow">Selected work</div><h2>Six sites,<br />all live.</h2></div>
+          <p>Open any of them. They were built for a company, courses, an event and an academy, plus one hotel concept.</p>
         </div>
 
         <div class="project-grid">
+          <a class="project-card featured" href="https://harsh-gupta07.github.io/code2career/" target="_blank" rel="noopener" data-reveal aria-label="Open Code2Career website">
+            <div class="project-visual"><div class="project-browser"><div class="browser-bar"><i></i><i></i><i></i></div><img src="assets/project-previews/code2career.webp" alt="Code2Career home page with a 3D model of the academy building" width="1400" height="875" /><span class="project-live">Live website</span></div></div>
+            <div class="project-content"><div class="project-top"><span class="project-index">01 · 3D launch site</span><span class="project-arrow">↗</span></div><h3>Code2Career</h3><p>Launch site for Sharma Computer Academy’s premium batch. Scrolling walks a student through the building: reception, class, practicals, then a placement interview. Directed by me and built with AI coding tools.</p><div class="project-tags"><span>React</span><span>TypeScript</span><span>Three.js</span><span>GSAP</span></div></div>
+          </a>
+
           <a class="project-card featured" href="https://a2info-tech.vercel.app" target="_blank" rel="noopener" data-reveal aria-label="Open A2 Infotech website">
             <div class="project-visual">
               <div class="project-browser">
@@ -768,57 +706,51 @@
               </div>
             </div>
             <div class="project-content">
-              <div class="project-top"><span class="project-index">01 · Internship work</span><span class="project-arrow">↗</span></div>
+              <div class="project-top"><span class="project-index">02 · Internship work</span><span class="project-arrow">↗</span></div>
               <h3>A2 Infotech Website</h3>
-              <p>A responsive company website with structured services, modern sections, clear navigation and a polished user journey.</p>
+              <p>Company website built during my internship, covering its services on desktop and phone.</p>
               <div class="project-tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Vercel</span></div>
             </div>
           </a>
 
           <a class="project-card" href="https://harsh-gupta07.github.io/VibeCoding-/" target="_blank" rel="noopener" data-reveal aria-label="Open Vibe Coding course landing page">
-            <div class="project-visual"><div class="project-browser"><div class="browser-bar"><i></i><i></i><i></i></div><img src="assets/project-previews/vibe-coding.svg" data-project-shot="https://harsh-gupta07.github.io/VibeCoding-/" alt="Preview of Vibe Coding course website" /><span class="project-live">Live website</span></div></div>
-            <div class="project-content"><div class="project-top"><span class="project-index">02 · Course product</span><span class="project-arrow">↗</span></div><h3>Vibe Coding Course</h3><p>A conversion-focused landing page for an AI-assisted coding course with curriculum, mentors, pricing and registration sections.</p><div class="project-tags"><span>Landing Page</span><span>Responsive UI</span><span>JavaScript</span><span>GitHub Pages</span></div></div>
+            <div class="project-visual"><div class="project-browser"><div class="browser-bar"><i></i><i></i><i></i></div><img src="assets/project-previews/vibe-coding.webp" alt="Vibe Coding course home page" width="1400" height="875" loading="lazy" /><span class="project-live">Live website</span></div></div>
+            <div class="project-content"><div class="project-top"><span class="project-index">03 · Course product</span><span class="project-arrow">↗</span></div><h3>Vibe Coding Course</h3><p>Landing page for an AI-assisted coding course, with curriculum, mentors, pricing and registration.</p><div class="project-tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>GitHub Pages</span></div></div>
           </a>
 
           <a class="project-card" href="https://harsh-gupta07.github.io/SCA-X-Build-with-AI/" target="_blank" rel="noopener" data-reveal data-delay="1" aria-label="Open SCA X Build with AI website">
-            <div class="project-visual"><div class="project-browser"><div class="browser-bar"><i></i><i></i><i></i></div><img src="assets/project-previews/build-with-ai.svg" data-project-shot="https://harsh-gupta07.github.io/SCA-X-Build-with-AI/" alt="Preview of SCA X Build with AI event website" /><span class="project-live">Live website</span></div></div>
-            <div class="project-content"><div class="project-top"><span class="project-index">03 · Event experience</span><span class="project-arrow">↗</span></div><h3>SCA × Build with AI</h3><p>An event website presenting technologies, speakers, agenda and registration through an energetic, structured interface.</p><div class="project-tags"><span>Event UI</span><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div></div>
+            <div class="project-visual"><div class="project-browser"><div class="browser-bar"><i></i><i></i><i></i></div><img src="assets/project-previews/build-with-ai.webp" alt="SCA × Build with AI event home page" width="1400" height="875" loading="lazy" /><span class="project-live">Live website</span></div></div>
+            <div class="project-content"><div class="project-top"><span class="project-index">04 · Event experience</span><span class="project-arrow">↗</span></div><h3>SCA × Build with AI</h3><p>Event website with the speakers, agenda, technologies and registration in one page.</p><div class="project-tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div></div>
           </a>
 
           <a class="project-card" href="https://sca-live-cricket-academy.vercel.app" target="_blank" rel="noopener" data-reveal aria-label="Open SCALive Cricket Academy website">
             <div class="project-visual"><div class="project-browser"><div class="browser-bar"><i></i><i></i><i></i></div><img src="assets/project-previews/cricket-academy.svg" data-project-shot="https://sca-live-cricket-academy.vercel.app" alt="Preview of SCALive Cricket Academy website" /><span class="project-live">Live website</span></div></div>
-            <div class="project-content"><div class="project-top"><span class="project-index">04 · Academy website</span><span class="project-arrow">↗</span></div><h3>SCALive Cricket Academy</h3><p>A responsive institutional website featuring training information, schedules, team details and contact sections.</p><div class="project-tags"><span>Institutional UI</span><span>Responsive Design</span><span>CSS3</span><span>Vercel</span></div></div>
+            <div class="project-content"><div class="project-top"><span class="project-index">05 · Academy website</span><span class="project-arrow">↗</span></div><h3>SCALive Cricket Academy</h3><p>Academy website with training details, schedules, the team and contact information.</p><div class="project-tags"><span>HTML5</span><span>CSS3</span><span>Vercel</span></div></div>
           </a>
 
           <a class="project-card" href="https://taj-hotel-website-dun.vercel.app" target="_blank" rel="noopener" data-reveal data-delay="1" aria-label="Open Taj Hotel concept website">
             <div class="project-visual"><div class="project-browser"><div class="browser-bar"><i></i><i></i><i></i></div><img src="assets/project-previews/taj-hotel.svg" data-project-shot="https://taj-hotel-website-dun.vercel.app" alt="Preview of Taj Hotel concept website" /><span class="project-live">Live website</span></div></div>
-            <div class="project-content"><div class="project-top"><span class="project-index">05 · Hospitality concept</span><span class="project-arrow">↗</span></div><h3>Taj Hotel Website</h3><p>A polished hospitality concept showcasing rooms, amenities and premium brand details in a refined responsive layout.</p><div class="project-tags"><span>Luxury UI</span><span>HTML5</span><span>CSS3</span><span>Vercel</span></div></div>
+            <div class="project-content"><div class="project-top"><span class="project-index">06 · Hospitality concept</span><span class="project-arrow">↗</span></div><h3>Taj Hotel Website</h3><p>A practice concept for a luxury hotel, showing its rooms and amenities. Not commissioned by Taj.</p><div class="project-tags"><span>HTML5</span><span>CSS3</span><span>Vercel</span></div></div>
           </a>
         </div>
       </div>
     </section>
 
-    <div class="marquee" aria-hidden="true"><div class="marquee-track">
-      <span class="marquee-item">HTML5</span><span class="marquee-item">CSS3</span><span class="marquee-item">JavaScript</span><span class="marquee-item">Responsive Design</span><span class="marquee-item">Semantic HTML</span><span class="marquee-item">Flexbox</span><span class="marquee-item">Git</span><span class="marquee-item">Vercel</span>
-      <span class="marquee-item">HTML5</span><span class="marquee-item">CSS3</span><span class="marquee-item">JavaScript</span><span class="marquee-item">Responsive Design</span><span class="marquee-item">Semantic HTML</span><span class="marquee-item">Flexbox</span><span class="marquee-item">Git</span><span class="marquee-item">Vercel</span>
-    </div></div>
-
     <section class="section section-dark" id="experience">
       <div class="container">
-        <div class="experience-intro" data-reveal><div class="eyebrow">Experience journey</div><h2>Building, leading,<br />growing.</h2><p class="section-copy">A progression from creative community work to production frontend development, AI research and industry-guided engineering.</p></div>
+        <div class="experience-intro" data-reveal><div class="eyebrow">Experience journey</div><h2>Where I’ve worked</h2></div>
 
         <div class="experience-timeline" aria-label="Professional experience timeline">
           <div class="timeline-progress" aria-hidden="true"></div>
 
           <article class="timeline-item is-golden" data-reveal="left">
             <span class="timeline-dot" aria-hidden="true"></span>
-            <div class="timeline-milestone">Golden milestone</div>
             <div class="timeline-meta"><time class="timeline-date" datetime="2026-09">Sep 2026 — Present</time><span class="timeline-status">Current</span></div>
             <div class="timeline-brandline">
               <span class="experience-logo experience-logo--epam"><img src="assets/experience-logos/linkedin-experience-epam-techarena.png" alt="EPAM logo" /></span>
               <div><h3>EPAM CoE Project Development Program</h3><div class="timeline-company">EPAM Systems × LNCT</div></div>
             </div>
-            <p>Selected for EPAM’s Centre of Excellence journey, gaining industry-oriented experience through project development, Agile collaboration and engineering practices that connect classroom foundations with real delivery.</p>
+            <p>Selected for EPAM’s Centre of Excellence program at LNCT, where we build a project in an Agile team using EPAM’s engineering practices.</p>
           </article>
 
           <article class="timeline-item" data-reveal="right">
@@ -882,47 +814,24 @@
     </section>
 
     <section class="section section-cream" id="skills">
-      <div class="container skills-grid">
-        <div class="skills-intro" data-reveal><div class="eyebrow">Technical toolkit</div><h2>Tools behind<br />the work.</h2><p class="section-copy">A working toolkit across frontend development, programming foundations, AI-assisted workflows and deployment.</p><span class="stack-code" aria-hidden="true">&lt;tech-stack /&gt;</span></div>
+      <div class="container">
+        <div class="skills-intro" data-reveal><div class="eyebrow">Skills</div><h2>What I work with</h2></div>
         <div class="skill-groups">
-          <section class="skill-group" aria-labelledby="core-front-end" data-reveal>
-            <div class="skill-group-head"><h3 id="core-front-end">Core Front-End</h3></div>
-            <div class="tool-grid">
-              <article class="tool-card"><span class="tool-icon"><img src="assets/icons/html5.svg" alt="HTML5 logo" /></span><span class="tool-copy"><strong>HTML5</strong><small>Semantic structure</small></span></article>
-              <article class="tool-card"><span class="tool-icon"><img src="assets/icons/css3.svg" alt="CSS3 logo" /></span><span class="tool-copy"><strong>CSS3</strong><small>Responsive styling</small></span></article>
-              <article class="tool-card"><span class="tool-icon"><img src="assets/icons/javascript.svg" alt="JavaScript logo" /></span><span class="tool-copy"><strong>JavaScript</strong><small>Interface behaviour</small></span></article>
-              <article class="tool-card is-concept"><span class="tool-icon"><img src="assets/icons/monitor-smartphone.svg" alt="Responsive devices icon" /></span><span class="tool-copy"><strong>Responsive Web Design</strong><small>Adaptive layouts</small></span></article>
-              <article class="tool-card is-concept"><span class="tool-icon"><img src="assets/icons/panels-top-left.svg" alt="Aligned layout panels icon" /></span><span class="tool-copy"><strong>Flexbox</strong><small>Flexible layout systems</small></span></article>
-              <article class="tool-card is-concept"><span class="tool-icon"><img src="assets/icons/code-xml.svg" alt="Structured code icon" /></span><span class="tool-copy"><strong>Semantic HTML</strong><small>Accessible documents</small></span></article>
-              <article class="tool-card is-concept"><span class="tool-icon"><img src="assets/icons/panel-top.svg" alt="Interface panel icon" /></span><span class="tool-copy"><strong>UI Development</strong><small>Polished interfaces</small></span></article>
-            </div>
-          </section>
-          <section class="skill-group" aria-labelledby="programming-foundations" data-reveal data-delay="1">
-            <div class="skill-group-head"><h3 id="programming-foundations">Programming Foundations</h3></div>
-            <div class="tool-grid">
-              <article class="tool-card"><span class="tool-icon"><img src="assets/icons/java.svg" alt="Java logo" /></span><span class="tool-copy"><strong>Java</strong><small>Programming fundamentals</small></span></article>
-              <article class="tool-card is-concept"><span class="tool-icon"><img src="assets/icons/boxes.svg" alt="Connected objects icon" /></span><span class="tool-copy"><strong>Object-Oriented Programming</strong><small>Classes and objects</small></span></article>
-              <article class="tool-card is-concept"><span class="tool-icon"><img src="assets/icons/shield-alert.svg" alt="Exception shield icon" /></span><span class="tool-copy"><strong>Exception Handling</strong><small>Reliable control flow</small></span></article>
-              <article class="tool-card is-concept"><span class="tool-icon"><img src="assets/icons/table-2.svg" alt="Data cells icon" /></span><span class="tool-copy"><strong>Arrays</strong><small>Indexed data</small></span></article>
-              <article class="tool-card is-concept"><span class="tool-icon"><img src="assets/icons/text-cursor-input.svg" alt="Text cursor icon" /></span><span class="tool-copy"><strong>Strings</strong><small>Text processing</small></span></article>
-              <article class="tool-card is-concept"><span class="tool-icon"><img src="assets/icons/search-code.svg" alt="Code search icon" /></span><span class="tool-copy"><strong>Searching</strong><small>Data discovery</small></span></article>
-              <article class="tool-card is-concept"><span class="tool-icon"><img src="assets/icons/chart-no-axes-column-increasing.svg" alt="Ascending bars icon" /></span><span class="tool-copy"><strong>Sorting</strong><small>Ordered data</small></span></article>
-              <article class="tool-card is-concept"><span class="tool-icon"><img src="assets/icons/move-horizontal.svg" alt="Opposing pointers icon" /></span><span class="tool-copy"><strong>Two-Pointer Technique</strong><small>Efficient traversal</small></span></article>
-              <article class="tool-card is-concept"><span class="tool-icon"><img src="assets/icons/blocks.svg" alt="Grouped data blocks icon" /></span><span class="tool-copy"><strong>Collections</strong><small>Structured data groups</small></span></article>
-            </div>
-          </section>
-          <section class="skill-group" aria-labelledby="developer-workflow" data-reveal data-delay="2">
-            <div class="skill-group-head"><h3 id="developer-workflow">Developer Workflow</h3></div>
-            <div class="tool-grid">
-              <article class="tool-card"><span class="tool-icon"><img src="assets/icons/git.svg" alt="Git logo" /></span><span class="tool-copy"><strong>Git</strong><small>Version control</small></span></article>
-              <article class="tool-card"><span class="tool-icon"><img src="assets/icons/github.svg" alt="GitHub logo" /></span><span class="tool-copy"><strong>GitHub</strong><small>Code collaboration</small></span></article>
-              <article class="tool-card"><span class="tool-icon"><img src="assets/icons/vscode.svg" alt="Visual Studio Code logo" /></span><span class="tool-copy"><strong>Visual Studio Code</strong><small>Development environment</small></span></article>
-              <article class="tool-card"><span class="tool-icon"><img src="assets/icons/vercel.svg" alt="Vercel logo" /></span><span class="tool-copy"><strong>Vercel</strong><small>Web deployment</small></span></article>
-              <article class="tool-card is-concept"><span class="tool-icon"><img src="assets/icons/terminal.svg" alt="Terminal prompt icon" /></span><span class="tool-copy"><strong>Prompt Engineering</strong><small>Clear AI instructions</small></span></article>
-              <article class="tool-card is-concept"><span class="tool-icon"><img src="assets/icons/bot.svg" alt="AI assistant icon" /></span><span class="tool-copy"><strong>AI-Assisted Coding</strong><small>Supported development</small></span></article>
-              <article class="tool-card is-concept"><span class="tool-icon"><img src="assets/icons/scan-search.svg" alt="Technology research icon" /></span><span class="tool-copy"><strong>AI Tool Research</strong><small>Emerging workflows</small></span></article>
-            </div>
-          </section>
+          <article class="skill-group" data-reveal data-delay="0">
+            <h3>Frontend</h3>
+            <ul><li><img src="assets/icons/html5.svg" alt="" width="22" height="22" />HTML5</li><li><img src="assets/icons/css3.svg" alt="" width="22" height="22" />CSS3</li><li><img src="assets/icons/javascript.svg" alt="" width="22" height="22" />JavaScript</li></ul>
+            <p>Responsive layouts, Flexbox and semantic, accessible markup.</p>
+          </article>
+          <article class="skill-group" data-reveal data-delay="1">
+            <h3>Programming</h3>
+            <ul><li><img src="assets/icons/java.svg" alt="" width="22" height="22" />Java</li></ul>
+            <p>Object-oriented programming and data structures: arrays, strings, sorting, searching, two pointers and collections.</p>
+          </article>
+          <article class="skill-group" data-reveal data-delay="2">
+            <h3>Workflow</h3>
+            <ul><li><img src="assets/icons/git.svg" alt="" width="22" height="22" />Git</li><li><img src="assets/icons/github.svg" alt="" width="22" height="22" />GitHub</li><li><img src="assets/icons/vscode.svg" alt="" width="22" height="22" />VS Code</li><li><img src="assets/icons/vercel.svg" alt="" width="22" height="22" />Vercel</li></ul>
+            <p>AI-assisted coding, prompt engineering and researching new AI tools.</p>
+          </article>
         </div>
       </div>
     </section>
@@ -933,23 +842,12 @@
         <div class="leadership-grid">
           <article class="leadership-main" data-reveal>
             <h3>Founder of TechArena LNCT.</h3>
-            <p>I lead a 30-member developer community—coordinating teams, partnerships, branding and on-ground execution. Our flagship Coding Premier League became a national-level coding event where <span class="counter" data-target="250" data-suffix="+" data-final="250+">250+</span> teams from across India competed, demonstrating my ability to build communities, manage high-responsibility work and deliver at scale.</p>
+            <p>I started a developer community at LNCT and now lead its 30 members: teams, partnerships, branding and running things on the day. Our Coding Premier League drew 250+ teams from across India.</p>
           </article>
           <div class="leadership-stats">
-            <article class="leadership-stat" data-reveal data-delay="1"><span class="metric counter" data-target="250" data-suffix="+" data-final="250+">250+</span><b>Participating teams from across India</b></article>
-            <article class="leadership-stat" data-reveal data-delay="2"><span class="metric">CPL</span><b>National-level coding event delivered by the team</b></article>
+            <article class="leadership-stat" data-reveal data-delay="1"><span class="metric">250+</span><b>Teams from across India</b></article>
+            <article class="leadership-stat" data-reveal data-delay="2"><span class="metric">7 hrs</span><b>Length of the national-level Coding Premier League</b></article>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section-dark">
-      <div class="container">
-        <div class="eyebrow" data-reveal>Proof of progress</div>
-        <div class="proof-grid">
-          <article class="proof-card" data-reveal><span class="label">Achievement</span><h3><span class="counter" data-target="100000" data-prefix="₹" data-format="indian" data-final="₹1,00,000">₹1,00,000</span> national-level quiz prize</h3><p>Won at PSY (Pratibha Samman Yojna 2025) and was honoured by the Collector of Bhopal.</p></article>
-          <article class="proof-card" data-reveal data-delay="1"><span class="label">Academic foundation</span><h3><span class="counter" data-target="8.34" data-decimals="2" data-suffix="/10" data-final="8.34/10">8.34/10</span> CGPA in Computer Science</h3><p>Pursuing B.Tech at Lakshmi Narain College of Technology Excellence, Bhopal.</p></article>
-          <article class="proof-card" data-reveal data-delay="2"><span class="label">Certification</span><h3>Microsoft 365 Certified: Fundamentals</h3><p>Certified by Microsoft in foundational cloud, productivity and collaboration concepts.</p></article>
         </div>
       </div>
     </section>
@@ -958,7 +856,7 @@
       <div class="container">
         <div class="contact-shell" data-reveal="scale">
           <div class="contact-inner">
-            <div><div class="eyebrow">Start a conversation</div><h2>Looking for someone who can build, research and lead?</h2><p>I’m open to software and frontend roles, AI research opportunities, internships, technical collaborations and community-focused projects.</p></div>
+            <div><div class="eyebrow">Start a conversation</div><h2>Need a site built? Write to me.</h2><p>I’m open to frontend roles, internships and technical collaborations. Email is the quickest way to reach me.</p></div>
             <div class="contact-actions">
               <a class="contact-link" href="mailto:code.harshgupta@gmail.com"><span><small>Email</small>code.harshgupta@gmail.com</span><b>↗</b></a>
               <a class="contact-link" href="tel:+918962658633"><span><small>Phone</small>+91 89626 58633</span><b>↗</b></a>
@@ -1007,66 +905,16 @@
       syncThemeControl();
     });
 
-    function formatCounterValue(counter, value) {
-      const decimals = Number(counter.dataset.decimals || 0);
-      const prefix = counter.dataset.prefix || '';
-      const suffix = counter.dataset.suffix || '';
-      let numberText;
-      if (counter.dataset.format === 'indian') {
-        numberText = new Intl.NumberFormat('en-IN', {
-          minimumFractionDigits: decimals,
-          maximumFractionDigits: decimals
-        }).format(value);
-      } else {
-        numberText = decimals > 0 ? value.toFixed(decimals) : String(Math.round(value));
-      }
-      return `${prefix}${numberText}${suffix}`;
-    }
-
-    function showFinalCounterValue(counter) {
-      counter.textContent = counter.dataset.final || formatCounterValue(counter, Number(counter.dataset.target));
-    }
-
-    function animateCounter(counter) {
-      if (counter.dataset.animated === 'true') return;
-      counter.dataset.animated = 'true';
-      if (reducePageMotion) {
-        showFinalCounterValue(counter);
-        return;
-      }
-      const target = Number(counter.dataset.target);
-      if (!Number.isFinite(target)) {
-        showFinalCounterValue(counter);
-        return;
-      }
-      const duration = Math.min(2000, Math.max(1200, Number(counter.dataset.duration || 1600)));
-      const startTime = performance.now();
-      function updateCounter(currentTime) {
-        const progress = Math.min((currentTime - startTime) / duration, 1);
-        const easedProgress = 1 - Math.pow(1 - progress, 3);
-        counter.textContent = formatCounterValue(counter, target * easedProgress);
-        if (progress < 1) {
-          window.requestAnimationFrame(updateCounter);
-        } else {
-          showFinalCounterValue(counter);
-        }
-      }
-      window.requestAnimationFrame(updateCounter);
-    }
-
     function initializePageMotion() {
       if (pageMotionStarted) return;
       pageMotionStarted = true;
-      window.clearTimeout(window.__portfolioSafetyTimer);
 
       const staggerGroups = [
         '.numbers-grid .number-item',
         '.detail-list .detail-row',
         '.project-grid .project-card',
         '.task-list .task',
-        '.tool-grid .tool-card',
-        '.leadership-stats .leadership-stat',
-        '.proof-grid .proof-card'
+        '.leadership-stats .leadership-stat'
       ];
       staggerGroups.forEach(selector => {
         document.querySelectorAll(selector).forEach((element, index) => {
@@ -1076,10 +924,8 @@
       });
 
       const revealElements = document.querySelectorAll('[data-reveal]');
-      const counters = document.querySelectorAll('.counter');
       if (reducePageMotion || !('IntersectionObserver' in window)) {
         revealElements.forEach(element => element.classList.add('visible'));
-        counters.forEach(showFinalCounterValue);
         return;
       }
 
@@ -1092,77 +938,9 @@
       }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
       revealElements.forEach(element => revealObserver.observe(element));
 
-      const counterObserver = new IntersectionObserver((entries, observer) => {
-        entries.forEach(entry => {
-          if (!entry.isIntersecting) return;
-          animateCounter(entry.target);
-          observer.unobserve(entry.target);
-        });
-      }, { threshold: 0.3 });
-      counters.forEach(counter => {
-        const originalWidth = counter.getBoundingClientRect().width;
-        if (originalWidth > 0) counter.style.minWidth = `${Math.ceil(originalWidth)}px`;
-        counter.textContent = formatCounterValue(counter, 0);
-        counterObserver.observe(counter);
-      });
     }
 
-    document.addEventListener('DOMContentLoaded', () => {
-      const root = document.documentElement;
-      const preloader = document.getElementById('portfolio-preloader');
-      const video = document.getElementById('portfolio-loader-video');
-      const progress = preloader?.querySelector('.loader-progress');
-      const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      let isClosing = false;
-      let fallbackTimer;
-
-      if (!root.classList.contains('preloader-active')) {
-        video?.pause();
-        preloader?.remove();
-        window.requestAnimationFrame(initializePageMotion);
-        return;
-      }
-
-      try { sessionStorage.setItem('portfolioLoaderSeen', 'true'); } catch (error) {}
-
-      function closePreloader() {
-        if (isClosing) return;
-        isClosing = true;
-        clearTimeout(fallbackTimer);
-        progress?.classList.add('is-hidden');
-        preloader?.classList.add('is-closing');
-        root.classList.remove('preloader-active');
-        root.classList.add('preloader-revealed');
-        window.setTimeout(() => {
-          if (video) {
-            video.pause();
-            video.removeAttribute('src');
-            video.querySelectorAll('source').forEach(source => source.removeAttribute('src'));
-            video.load();
-          }
-          preloader?.remove();
-          initializePageMotion();
-        }, reduceMotion ? 200 : 760);
-      }
-
-      if (!preloader || !video) {
-        root.classList.remove('preloader-active');
-        root.classList.add('preloader-revealed');
-        window.requestAnimationFrame(initializePageMotion);
-        return;
-      }
-      video.muted = true;
-      video.defaultMuted = true;
-      video.volume = 0;
-      video.addEventListener('playing', () => progress?.classList.add('is-hidden'), { once: true });
-      video.addEventListener('ended', closePreloader, { once: true });
-      video.addEventListener('error', closePreloader, { once: true });
-      fallbackTimer = window.setTimeout(closePreloader, 7000);
-      const playAttempt = video.play();
-      if (playAttempt && typeof playAttempt.catch === 'function') playAttempt.catch(closePreloader);
-    }, { once: true });
-
-    window.setTimeout(initializePageMotion, 8000);
+    initializePageMotion();
 
     const menuButton = document.querySelector('.menu-button');
     const navLinks = document.querySelectorAll('.nav-links a');

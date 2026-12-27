@@ -1,18 +1,22 @@
-HARSH GUPTA — FRONT-END DEVELOPER PORTFOLIO
+HARSH GUPTA: FRONTEND DEVELOPER PORTFOLIO
 
-Files:
+Files
 - index.html                Main portfolio website
-- Harsh_Gupta_Resume.pdf    Final résumé linked from the website
+- tokens.css                Colour and type tokens
+- Harsh_Gupta_Resume.pdf    Résumé linked from the website
 - assets/harsh-gupta.webp   Portfolio photograph
-- assets/project-previews/  Offline project preview fallbacks
+- assets/og.jpg             Picture shown when the link is shared
+- assets/project-previews/  Project screenshots (.webp) and placeholders (.svg)
 
-DEPLOY ON VERCEL
-1. Keep the complete folder structure unchanged.
-2. Upload this folder to a GitHub repository, or drag it into Vercel.
-3. No build command is needed because this is a static website.
-4. The project cards automatically request fresh website screenshots online.
+Deploy
+No build step. Pushing to main publishes the site to GitHub Pages.
+The folder can also be dragged into Vercel as it is.
 
-IMPORTANT
-- Do not rename or move Harsh_Gupta_Resume.pdf unless you also update its links in index.html.
-- The five project cards are fully clickable.
-- Contact email: code.harshgupta@gmail.com
+Updating
+- New résumé: replace Harsh_Gupta_Resume.pdf and keep the same file name.
+- Three projects (A2 Infotech, Cricket Academy, Taj Hotel) still load their
+  screenshot from an online service and show an .svg placeholder until it
+  arrives. To fix one, save a 1400 x 875 screenshot as .webp in
+  assets/project-previews/ and point its <img> in index.html at it.
+
+Contact email: code.harshgupta@gmail.com
